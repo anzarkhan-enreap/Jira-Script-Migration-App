@@ -1,0 +1,32 @@
+modules:
+  jira:globalPage:
+    - key: script-migration-page
+      title: Script Migration Assistant
+      layout: basic
+      resource: main
+      resolver:
+        function: resolver
+
+  function:
+    - key: resolver
+      handler: index.handler
+
+  llm:
+    - key: llm-app
+      model:
+        - claude
+
+resources:
+  - key: main
+    path: static/app/build
+
+permissions:
+  scopes:
+    - manage:jira-configuration
+    - read:jira-work
+    - storage:app
+
+app:
+  id: ari:cloud:ecosystem::app/0888cfce-80a3-4e86-9093-3b16e25b13f7
+  runtime:
+    name: nodejs24.x

@@ -1,0 +1,22 @@
+{
+  "name": "jira-script-migration",
+  "version": "1.0.0",
+  "description": "ScriptRunner DC to Jira Cloud migration assistant — Forge edition",
+  "main": "src/resolvers/index.js",
+  "scripts": {
+    "deploy": "forge deploy",
+    "deploy:prod": "forge deploy --environment production",
+    "install:app": "forge install",
+    "tunnel": "forge tunnel",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/kvs": "^1.0.0",
+    "@forge/llm": "^0.6.6",
+    "@forge/resolver": "^1.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  }
+}
