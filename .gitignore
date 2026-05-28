@@ -1,0 +1,30 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+lib/
+.cache/
+
+# Local environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# IDE folders
+.vscode/
+.idea/
+
+# Forge local files
+.forge/
+
+# OS generated files
+.DS_Store
+Thumbs.db
